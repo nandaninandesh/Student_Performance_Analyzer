@@ -1,6 +1,6 @@
 Student Performance System
 
-A menu based Python project to store student marks and check their performance. Records are saved in a CSV file, so they are not lost when the program is closed.
+A menu based Python project to store student marks and check their performance. Records are saved in a CSV file, so they are not lost when the program is closed. student_data.csv contains sample data for testing.
 
 Features -
 Add, view, search, update and delete students
