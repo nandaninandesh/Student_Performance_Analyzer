@@ -193,8 +193,9 @@ def graphs(df):
         ch = input("Choice: ").strip()
 
         if ch == "1":
-            bar_graph(df["Name"], df[SUBJECTS].sum(axis=1),
-                      "Total marks of students", "Total")
+            top = df.assign(Total=df[SUBJECTS].sum(axis=1)).nlargest(10, "Total")
+            bar_graph(top["Name"], top["Total"],
+                      "Top 10 students by total marks", "Total")
         elif ch == "2":
             bar_graph(SUBJECTS, df[SUBJECTS].mean(),
                       "Subject wise average", "Average")
